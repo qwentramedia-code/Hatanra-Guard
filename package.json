@@ -1,0 +1,15 @@
+{
+  "name": "hatanra-guard",
+  "version": "1.0.0",
+  "description": "Discord sunucu koruma botu (guard, whitelist, reklam engel, backup)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Necip Yavuz",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.24.2",
+    "dotenv": "^16.6.0"
+  }
+}
